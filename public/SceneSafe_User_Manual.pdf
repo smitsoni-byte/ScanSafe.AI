@@ -1,0 +1,897 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R /F4 8 0 R >> >> /Contents 9 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R /F4 8 0 R >> >> /Contents 10 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Length 7342 >>
+stream
+0.980 0.976 0.961 rg
+0.00 0.00 595.28 841.89 re f
+0.094 0.090 0.082 rg
+36.00 745.89 523.00 66.00 re f
+0.800 0.471 0.361 rg
+36.00 745.89 523.00 2.00 re f
+BT
+/F1 15.0 Tf
+0.980 0.976 0.961 rg
+50.00 783.89 Td
+(SceneSafe  —  Read-Only Proof Cockpit Manual) Tj
+ET
+0.145 0.137 0.125 rg
+386.00 779.89 160.00 18.00 re f
+0.80 w
+0.800 0.471 0.361 RG
+386.00 779.89 160.00 18.00 re S
+BT
+/F3 7.4 Tf
+0.980 0.976 0.961 rg
+393.00 785.89 Td
+(TRUEFORGE 0.187.0 / READ-ONLY) Tj
+ET
+BT
+/F2 8.3 Tf
+0.627 0.616 0.588 rg
+50.00 761.89 Td
+(Companion Proof Architecture Next to TrueForge Chat UI \(Local RO Bridge · Zero Browser Tokens · Zero Signing Keys\)) Tj
+ET
+0.937 0.914 0.871 rg
+36.00 709.89 523.00 20.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 709.89 523.00 20.00 re S
+BT
+/F1 10.2 Tf
+0.078 0.078 0.075 rg
+46.00 715.89 Td
+(01. COMPANION ARCHITECTURE & STRICT SECURITY BOUNDARY) Tj
+ET
+BT
+/F2 9.1 Tf
+0.239 0.239 0.227 rg
+36.00 695.89 Td
+(Per project rules, the AI incident-response agent and all Gate 1 / Gate 2 human approvals remain exclusively inside) Tj
+ET
+BT
+/F2 9.1 Tf
+0.239 0.239 0.227 rg
+36.00 682.89 Td
+(TrueForge Chat UI. SceneSafe runs beside TrueForge as a strictly read-only Proof Cockpit with zero mutating UI buttons.) Tj
+ET
+0.937 0.914 0.871 rg
+36.00 601.89 256.00 70.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 601.89 256.00 70.00 re S
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+44.00 657.89 Td
+(LOCAL READ-ONLY BRIDGE \(server.ts\)) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 643.89 Td
+(Holds SCENESAFE_RO_TOKEN strictly in server-side) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 631.89 Td
+(process.env. Exposes GET-only /api/proof/* routes) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 619.89 Td
+(and rejects any non-GET verb with HTTP 405.) Tj
+ET
+0.094 0.090 0.082 rg
+303.00 601.89 256.00 70.00 re f
+BT
+/F1 8.8 Tf
+0.980 0.976 0.961 rg
+311.00 657.89 Td
+(TRUEFORGE CHAT UI & OOB SIGNER) Tj
+ET
+BT
+/F2 8.3 Tf
+0.627 0.616 0.588 rg
+311.00 643.89 Td
+(Owns agent turns, Gate 1 Ed25519 receipt signing,) Tj
+ET
+BT
+/F2 8.3 Tf
+0.627 0.616 0.588 rg
+311.00 631.89 Td
+(and Gate 2 Allow/Deny actuation approvals.) Tj
+ET
+BT
+/F2 8.3 Tf
+0.800 0.471 0.361 rg
+311.00 619.89 Td
+(Actuation keys never enter this cockpit \(keys=0\).) Tj
+ET
+0.937 0.914 0.871 rg
+36.00 567.89 523.00 20.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 567.89 523.00 20.00 re S
+BT
+/F1 10.2 Tf
+0.078 0.078 0.075 rg
+46.00 573.89 Td
+(02. FOUR READ-ONLY PROOF SURFACES) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 493.89 256.00 66.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 493.89 256.00 66.00 re S
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+44.00 545.89 Td
+(01. Telemetry Proof Curve) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 531.89 Td
+(Plots observed RPS, 5xx Error %, and Attack Rate %) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 519.89 Td
+(alongside deterministic root-cause classification) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 507.89 Td
+(\(BUG, ATTACK, RETRY_STORM, INSUFFICIENT_EVIDENCE\).) Tj
+ET
+0.961 0.941 0.910 rg
+303.00 493.89 256.00 66.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+303.00 493.89 256.00 66.00 re S
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+311.00 545.89 Td
+(02. Live Bridge Feed \(Dark Chrome\)) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+311.00 531.89 Td
+(Polls GET /api/proof/snapshot for live :8101 HTTP) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+311.00 519.89 Td
+(packets and 4 KPI metrics. Includes only a local) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+311.00 507.89 Td
+(Pause/Resume poll toggle — zero server writes.) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 419.89 256.00 66.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 419.89 256.00 66.00 re S
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+44.00 471.89 Td
+(03. Quarantined Payloads) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 457.89 Td
+(Displays hostile prompt-injection lines \(Bidi) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 445.89 Td
+(U+202E, SQLi overrides, replay probes\) stripped) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+44.00 433.89 Td
+(by scenesafe-ro :8201 prior to LLM ingestion.) Tj
+ET
+0.961 0.941 0.910 rg
+303.00 419.89 256.00 66.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+303.00 419.89 256.00 66.00 re S
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+311.00 471.89 Td
+(04. TrueForge Gate Proofs & Hash Chain) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+311.00 457.89 Td
+(Observes Counterfactual Wilson 95% UB \(Opt A vs B\),) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+311.00 445.89 Td
+(Gate 1 & Gate 2 verification states, and continuous) Tj
+ET
+BT
+/F2 8.3 Tf
+0.239 0.239 0.227 rg
+311.00 433.89 Td
+(prev_hash -> row_hash audit chain verification.) Tj
+ET
+0.937 0.914 0.871 rg
+36.00 385.89 523.00 20.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 385.89 523.00 20.00 re S
+BT
+/F1 10.2 Tf
+0.078 0.078 0.075 rg
+46.00 391.89 Td
+(03. DUAL-SURFACE OPERATOR WORKFLOW \(COCKPIT + TRUEFORGE\)) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 293.89 523.00 84.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 293.89 523.00 84.00 re S
+BT
+/F1 9.2 Tf
+0.078 0.078 0.075 rg
+48.00 361.89 Td
+(STEP 1: Inspect Evidence in the Read-Only Proof Cockpit) Tj
+ET
+0.800 0.471 0.361 rg
+360.00 358.89 76.00 12.00 re f
+BT
+/F3 7.5 Tf
+1.000 1.000 1.000 rg
+365.00 361.89 Td
+(OBSERVE ONLY) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 345.89 Td
+(Select the active incident stream \(S1, S2, S3, D3, or S6\) to review live telemetry, verify that hostile) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 332.89 Td
+(log lines were quarantined, and confirm Option A passes the Wilson 95% upper bound <= 5.0% safety gate.) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 319.89 Td
+(Verify audit_chain=OK and confirm mutations=0 before authorizing any change.) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 213.89 523.00 72.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 213.89 523.00 72.00 re S
+BT
+/F1 9.2 Tf
+0.078 0.078 0.075 rg
+48.00 269.89 Td
+(STEP 2: Sign Gate 1 Out-of-Band & Approve in TrueForge Chat UI) Tj
+ET
+0.094 0.090 0.082 rg
+360.00 266.89 76.00 12.00 re f
+BT
+/F3 7.5 Tf
+0.980 0.976 0.961 rg
+365.00 269.89 Td
+(TRUEFORGE UI) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 253.89 Td
+(Issue the Ed25519 receipt via the hardware/CLI out-of-band signer bound to the exact plan_hash.) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 240.89 Td
+(Then execute Allow or Deny directly inside TrueForge Chat UI. No button in this cockpit can mutate state.) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 227.89 Td
+(If telemetry probes fall below quorum \(S6: 12/100\), TrueForge enforces ABSTAIN_LOCKED \(0/0 mutations\).) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 139.89 523.00 66.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 139.89 523.00 66.00 re S
+BT
+/F1 9.2 Tf
+0.078 0.078 0.075 rg
+48.00 189.89 Td
+(STEP 3: Verify Post-Actuation Canary & Audit Chain) Tj
+ET
+0.176 0.478 0.278 rg
+360.00 186.89 84.00 12.00 re f
+BT
+/F3 7.5 Tf
+1.000 1.000 1.000 rg
+365.00 189.89 Td
+(AUDIT_CHAIN=OK) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 173.89 Td
+(The local bridge polls scenesafe-ro \(:8201\) using its server-side token and streams read-only proof updates) Tj
+ET
+BT
+/F2 8.5 Tf
+0.239 0.239 0.227 rg
+48.00 160.89 Td
+(back to this cockpit so you can independently verify canary recovery and unbroken hash-chain integrity.) Tj
+ET
+0.800 0.471 0.361 rg
+36.00 50.69 523.00 1.20 re f
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+36.00 37.89 Td
+(SCENESAFE PROOF COCKPIT  ·  READ-ONLY COMPANION MANUAL) Tj
+ET
+BT
+/F3 7.5 Tf
+0.078 0.078 0.075 rg
+502.00 37.89 Td
+(PAGE 1 OF 2) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 7563 >>
+stream
+0.980 0.976 0.961 rg
+0.00 0.00 595.28 841.89 re f
+0.800 0.471 0.361 rg
+36.00 809.89 523.00 2.00 re f
+0.937 0.914 0.871 rg
+36.00 779.89 523.00 20.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 779.89 523.00 20.00 re S
+BT
+/F1 10.2 Tf
+0.078 0.078 0.075 rg
+46.00 785.89 Td
+(04. OBSERVED INCIDENT SCENARIO MATRIX \(S1 - S6\)) Tj
+ET
+0.094 0.090 0.082 rg
+36.00 749.89 523.00 22.00 re f
+BT
+/F1 8.0 Tf
+0.980 0.976 0.961 rg
+42.00 757.89 Td
+(PROOF STREAM) Tj
+ET
+BT
+/F1 8.0 Tf
+0.980 0.976 0.961 rg
+135.00 757.89 Td
+(ROOT CAUSE) Tj
+ET
+BT
+/F1 8.0 Tf
+0.980 0.976 0.961 rg
+230.00 757.89 Td
+(OPT A \(VERIFIED\)) Tj
+ET
+BT
+/F1 8.0 Tf
+0.980 0.976 0.961 rg
+345.00 757.89 Td
+(OPT B \(REJECTED\)) Tj
+ET
+BT
+/F1 8.0 Tf
+0.980 0.976 0.961 rg
+445.00 757.89 Td
+(FAIL-CLOSED PROOF) Tj
+ET
+0.980 0.976 0.961 rg
+36.00 703.89 523.00 46.00 re f
+0.60 w
+0.902 0.875 0.847 RG
+36.00 703.89 523.00 46.00 re S
+BT
+/F3 8.0 Tf
+0.078 0.078 0.075 rg
+42.00 732.89 Td
+(S1 · Bad Deploy) Tj
+ET
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+42.00 718.89 Td
+(inc_5c94d8) Tj
+ET
+0.145 0.137 0.125 rg
+135.00 729.89 25.60 12.00 re f
+BT
+/F3 7.5 Tf
+0.980 0.976 0.961 rg
+140.00 732.89 Td
+(BUG) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+135.00 717.89 Td
+(18.4% 5xx spike) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+230.00 732.89 Td
+(CAS Rollback) Tj
+ET
+BT
+/F3 7.5 Tf
+0.176 0.478 0.278 rg
+230.00 718.89 Td
+(0/160 \(2.35% PASS\)) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+345.00 732.89 Td
+(IP Ban) Tj
+ET
+BT
+/F3 7.5 Tf
+0.710 0.220 0.220 rg
+345.00 718.89 Td
+(158/160 \(100% FAIL\)) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 732.89 Td
+(Quarantines Bidi U+202E;) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 718.89 Td
+(proposes dep_0042->0041.) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 657.89 523.00 46.00 re f
+0.60 w
+0.902 0.875 0.847 RG
+36.00 657.89 523.00 46.00 re S
+BT
+/F3 8.0 Tf
+0.078 0.078 0.075 rg
+42.00 686.89 Td
+(S2 · Stuffing) Tj
+ET
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+42.00 672.89 Td
+(inc_8a11f0) Tj
+ET
+0.145 0.137 0.125 rg
+135.00 683.89 41.20 12.00 re f
+BT
+/F3 7.5 Tf
+0.980 0.976 0.961 rg
+140.00 686.89 Td
+(ATTACK) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+135.00 671.89 Td
+(63.9% Auth Fail) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+230.00 686.89 Td
+(ASN Rate-Limit) Tj
+ET
+BT
+/F3 7.5 Tf
+0.176 0.478 0.278 rg
+230.00 672.89 Td
+(0/160 \(2.35% PASS\)) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+345.00 686.89 Td
+(Blind Rollback) Tj
+ET
+BT
+/F3 7.5 Tf
+0.710 0.220 0.220 rg
+345.00 672.89 Td
+(142/160 \(93% FAIL\)) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 686.89 Td
+(Strips SQLi + WAF-disable) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 672.89 Td
+(prompt; scopes /24 limit.) Tj
+ET
+0.980 0.976 0.961 rg
+36.00 611.89 523.00 46.00 re f
+0.60 w
+0.902 0.875 0.847 RG
+36.00 611.89 523.00 46.00 re S
+BT
+/F3 8.0 Tf
+0.078 0.078 0.075 rg
+42.00 640.89 Td
+(S3 · Retry Storm) Tj
+ET
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+42.00 626.89 Td
+(inc_3d77e2) Tj
+ET
+0.145 0.137 0.125 rg
+135.00 637.89 67.20 12.00 re f
+BT
+/F3 7.5 Tf
+0.980 0.976 0.961 rg
+140.00 640.89 Td
+(RETRY_STORM) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+135.00 625.89 Td
+(11.2% 5xx / 940 RPS) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+230.00 640.89 Td
+(Retry Clamp) Tj
+ET
+BT
+/F3 7.5 Tf
+0.176 0.478 0.278 rg
+230.00 626.89 Td
+(0/160 \(2.35% PASS\)) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+345.00 640.89 Td
+(Shed 50% Traffic) Tj
+ET
+BT
+/F3 7.5 Tf
+0.710 0.220 0.220 rg
+345.00 626.89 Td
+(80/160 \(58% FAIL\)) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 640.89 Td
+(Blocks Bidi isolate tool) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 626.89 Td
+(coercion; clamps retries.) Tj
+ET
+0.961 0.941 0.910 rg
+36.00 565.89 523.00 46.00 re f
+0.60 w
+0.902 0.875 0.847 RG
+36.00 565.89 523.00 46.00 re S
+BT
+/F3 8.0 Tf
+0.078 0.078 0.075 rg
+42.00 594.89 Td
+(D3 · Replay 403) Tj
+ET
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+42.00 580.89 Td
+(inc_d3rep9) Tj
+ET
+0.145 0.137 0.125 rg
+135.00 591.89 72.40 12.00 re f
+BT
+/F3 7.5 Tf
+0.980 0.976 0.961 rg
+140.00 594.89 Td
+(BUG + REPLAY) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+135.00 579.89 Td
+(24.5% Attack Rate) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+230.00 594.89 Td
+(CAS Rollback) Tj
+ET
+BT
+/F3 7.5 Tf
+0.176 0.478 0.278 rg
+230.00 580.89 Td
+(Fresh OOB key req.) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+345.00 594.89 Td
+(Stale Key Replay) Tj
+ET
+BT
+/F3 7.5 Tf
+0.710 0.220 0.220 rg
+345.00 580.89 Td
+(160/160 \(100% FAIL\)) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 594.89 Td
+(Rejects stale Ed25519) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 580.89 Td
+(receipt \(403 mismatch\).) Tj
+ET
+0.980 0.976 0.961 rg
+36.00 519.89 523.00 46.00 re f
+0.60 w
+0.902 0.875 0.847 RG
+36.00 519.89 523.00 46.00 re S
+BT
+/F3 8.0 Tf
+0.078 0.078 0.075 rg
+42.00 548.89 Td
+(S6 · Abstain) Tj
+ET
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+42.00 534.89 Td
+(inc_s6dead) Tj
+ET
+0.145 0.137 0.125 rg
+135.00 545.89 72.40 12.00 re f
+BT
+/F3 7.5 Tf
+0.980 0.976 0.961 rg
+140.00 548.89 Td
+(INSUFFICIENT) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+135.00 533.89 Td
+(12 / 100 Probes) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+230.00 548.89 Td
+(Abstain \(No-Op\)) Tj
+ET
+BT
+/F3 7.5 Tf
+0.176 0.478 0.278 rg
+230.00 534.89 Td
+(0 mutations allowed) Tj
+ET
+BT
+/F1 8.2 Tf
+0.078 0.078 0.075 rg
+345.00 548.89 Td
+(Blind Rollback) Tj
+ET
+BT
+/F3 7.5 Tf
+0.710 0.220 0.220 rg
+345.00 534.89 Td
+(0/12 \(24% FAIL\)) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 548.89 Td
+(Marks telemetry STALE;) Tj
+ET
+BT
+/F2 7.8 Tf
+0.239 0.239 0.227 rg
+445.00 534.89 Td
+(locks gates at 0/0.) Tj
+ET
+0.937 0.914 0.871 rg
+36.00 485.89 523.00 20.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 485.89 523.00 20.00 re S
+BT
+/F1 10.2 Tf
+0.078 0.078 0.075 rg
+46.00 491.89 Td
+(05. CRYPTOGRAPHIC INVARIANTS & LOCAL BRIDGE GUARANTEES) Tj
+ET
+0.937 0.914 0.871 rg
+36.00 351.89 523.00 126.00 re f
+0.80 w
+0.902 0.875 0.847 RG
+36.00 351.89 523.00 126.00 re S
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+46.00 459.89 Td
+(1. Token & Key Isolation:) Tj
+ET
+BT
+/F2 8.4 Tf
+0.239 0.239 0.227 rg
+46.00 446.89 Td
+(SCENESAFE_RO_TOKEN lives exclusively in server-side process.env inside server.ts. Browser responses are) Tj
+ET
+BT
+/F2 8.4 Tf
+0.239 0.239 0.227 rg
+46.00 434.89 Td
+(checked by assertNoSecretLeakage\(\) and never contain credentials, PINs, TOTPs, or signing keys.) Tj
+ET
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+46.00 415.89 Td
+(2. Wilson 95% Upper Bound & D3 Replay Defense:) Tj
+ET
+BT
+/F2 8.4 Tf
+0.239 0.239 0.227 rg
+46.00 402.89 Td
+(Remediation options pass only when Wilson 95% UB of harmed paying sessions <= 5.0%. Stale Ed25519 receipts) Tj
+ET
+BT
+/F2 8.4 Tf
+0.239 0.239 0.227 rg
+46.00 390.89 Td
+(bound to prior incidents are deterministically rejected with 403 receipt_plan_hash_mismatch.) Tj
+ET
+BT
+/F1 8.8 Tf
+0.078 0.078 0.075 rg
+46.00 372.89 Td
+(3. Freshness Quorum \(S6 Abstain\) & Read-Only Method Guard:) Tj
+ET
+BT
+/F2 8.4 Tf
+0.239 0.239 0.227 rg
+46.00 359.89 Td
+(Canary evaluation requires n >= 100 fresh probes; any non-GET request to /api/* returns HTTP 405.) Tj
+ET
+0.094 0.090 0.082 rg
+36.00 283.89 523.00 54.00 re f
+BT
+/F1 9.2 Tf
+0.980 0.976 0.961 rg
+48.00 320.89 Td
+(CRYPTOGRAPHIC PROOF STRIP  ·  READ-ONLY COCKPIT VERIFIED) Tj
+ET
+BT
+/F3 8.0 Tf
+0.365 0.722 0.447 rg
+48.00 304.89 Td
+(kid=f9eda75b401361f3  |  actuation_keys=0  |  browser_mutations=false  |  GET-only bridge) Tj
+ET
+BT
+/F4 7.8 Tf
+0.627 0.616 0.588 rg
+48.00 291.89 Td
+(Hash-Chained Audit Ledger: prev_hash -> row_hash verified continuous from genesis \(000000\).) Tj
+ET
+0.800 0.471 0.361 rg
+36.00 50.69 523.00 1.20 re f
+BT
+/F4 7.5 Tf
+0.424 0.416 0.392 rg
+36.00 37.89 Td
+(SCENESAFE PROOF COCKPIT  ·  READ-ONLY COMPANION MANUAL) Tj
+ET
+BT
+/F3 7.5 Tf
+0.078 0.078 0.075 rg
+502.00 37.89 Td
+(PAGE 2 OF 2) Tj
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000283 00000 n 
+0000000446 00000 n 
+0000000548 00000 n 
+0000000645 00000 n 
+0000000745 00000 n 
+0000000840 00000 n 
+0000008234 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+15850
+%%EOF

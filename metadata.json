@@ -1,0 +1,6 @@
+{
+  "name": "SceneSafe — Fail-Closed Incident Control Plane",
+  "description": "Engineering-grade fail-closed incident control plane for an AI incident-response agent built on TrueForge 0.187.0 and split read-only/actuation MCP servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

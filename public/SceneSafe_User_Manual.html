@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SceneSafe — Technical Operations & User Manual</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Bricolage+Grotesque:wght@400;500;600;700&family=Saira:wght@600;700&family=Azeret+Mono:wght@400;500;600;700&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm 12mm 12mm 12mm;
+    }
+
+    body {
+      font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #ffffff;
+      color: #0d0d0d;
+      font-size: 9.8pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .m-bar {
+      height: 5px;
+      width: 100%;
+      background: linear-gradient(90deg, #0066b1 0%, #0066b1 33.33%, #1c69d4 33.33%, #1c69d4 66.66%, #e22718 66.66%, #e22718 100%);
+      margin-bottom: 12px;
+    }
+
+    .header-box {
+      background: #000000;
+      color: #ffffff;
+      padding: 14px 18px;
+      border: 1px solid #000000;
+      margin-bottom: 12px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .m-slashes {
+      display: inline-flex;
+      height: 18px;
+    }
+    .m-slashes span {
+      display: inline-block;
+      width: 7px;
+      height: 18px;
+      transform: skewX(-18deg);
+    }
+    .s-1 { background: #0066b1; }
+    .s-2 { background: #1c69d4; }
+    .s-3 { background: #e22718; }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: 16pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .doc-badge {
+      font-family: 'Azeret Mono', monospace;
+      font-size: 8pt;
+      background: #1a1a1a;
+      border: 1px solid #3c3c3c;
+      padding: 4px 8px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-size: 9pt;
+      color: #bbbbbb;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 10.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: #0d0d0d;
+      color: #ffffff;
+      padding: 5px 10px;
+      margin-top: 10px;
+      margin-bottom: 7px;
+      border-left: 4px solid #1c69d4;
+    }
+
+    h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 9pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #000000;
+      margin-bottom: 3px;
+    }
+
+    p {
+      margin-bottom: 5px;
+      color: #1a1a1a;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .card {
+      border: 1px solid #262626;
+      background: #f8f9fa;
+      padding: 7px 10px;
+    }
+
+    .mono {
+      font-family: 'Azeret Mono', monospace;
+      font-size: 8.2pt;
+    }
+
+    .tag {
+      display: inline-block;
+      font-family: 'Azeret Mono', monospace;
+      font-size: 7.2pt;
+      font-weight: 700;
+      padding: 1px 5px;
+      text-transform: uppercase;
+    }
+
+    .tag-blue { background: #1c69d4; color: #ffffff; }
+    .tag-red { background: #e22718; color: #ffffff; }
+    .tag-green { background: #0fa336; color: #000000; }
+    .tag-amber { background: #f4b400; color: #000000; }
+    .tag-dark { background: #262626; color: #ffffff; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+      margin-bottom: 8px;
+      font-size: 8.4pt;
+    }
+
+    th {
+      background: #0d0d0d;
+      color: #ffffff;
+      font-family: 'Syne', sans-serif;
+      font-size: 7.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: left;
+      padding: 5px 7px;
+      border: 1px solid #262626;
+    }
+
+    td {
+      padding: 5px 7px;
+      border: 1px solid #cccccc;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background: #f4f5f7;
+    }
+
+    .step-list {
+      list-style: none;
+      margin-bottom: 6px;
+    }
+
+    .step-list li {
+      margin-bottom: 5px;
+      padding-left: 9px;
+      border-left: 2px solid #1c69d4;
+    }
+
+    .footer {
+      margin-top: 10px;
+      padding-top: 6px;
+      border-top: 2px solid #000000;
+      display: flex;
+      justify-content: space-between;
+      font-family: 'Azeret Mono', monospace;
+      font-size: 7.2pt;
+      color: #4d4d4d;
+    }
+  </style>
+</head>
+<body>
+  <div class="m-bar"></div>
+  <div class="header-box">
+    <div class="header-top">
+      <div class="brand-row">
+        <div class="m-slashes">
+          <span class="s-1"></span>
+          <span class="s-2"></span>
+          <span class="s-3"></span>
+        </div>
+        <h1>SCENESAFE // USER MANUAL</h1>
+      </div>
+      <div class="doc-badge">TRUEFORGE 0.187.0 · FAIL-CLOSED</div>
+    </div>
+    <div class="subtitle">
+      Operator Reference &amp; Standard Operating Procedures for the Two-Gate Incident Control Plane (<span class="mono">scenesafe-ro :8201</span> / <span class="mono">scenesafe-act :8202</span> / <span class="mono">target_shop :8101</span>)
+    </div>
+  </div>
+
+  <h2>01 // SYSTEM ARCHITECTURE &amp; FAIL-CLOSED MODEL</h2>
+  <p>
+    <strong>SceneSafe</strong> is a fail-closed incident-response control plane designed to prevent autonomous AI agents from executing destructive production changes when exposed to hostile log prompt injections, stolen bearer tokens, replayed cryptographic receipts, or dead telemetry scrapers.
+  </p>
+  <div class="grid-2">
+    <div class="card">
+      <h3>READ-ONLY MCP SERVER (<span class="mono">scenesafe-ro :8201</span>)</h3>
+      <p>
+        Ingests telemetry and application logs with <strong>0 actuation keys mounted</strong>. Automatically strips and quarantines hostile log lines (such as Unicode Bidi overrides <span class="mono">U+202E</span> and tool-hijack directives) before LLM reasoning.
+      </p>
+    </div>
+    <div class="card">
+      <h3>ACTUATION MCP SERVER (<span class="mono">scenesafe-act :8202</span>)</h3>
+      <p>
+        Enforces a deterministic <strong>Two-Gate Hardware Interlock</strong> with a hard budget of <span class="mono">Mutations: 0 / 1</span>. Every mutation requires both an out-of-band Ed25519 receipt (<span class="mono">GATE 01</span>) and human approval (<span class="mono">GATE 02</span>).
+      </p>
+    </div>
+  </div>
+
+  <h2>02 // INTERFACE NAVIGATION &amp; 4-PANEL COMMAND MATRIX</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>PANEL 01 // TELEMETRY GRAPH</h3>
+      <p>
+        Displays real-time time-series lines for <strong>RPS</strong> (blue), <strong>5xx Error Rate %</strong> (red), and <strong>Attack Rate %</strong> (dashed blue), alongside the deterministic Root Cause badge (<span class="tag tag-dark">BUG</span>, <span class="tag tag-dark">ATTACK</span>, <span class="tag tag-dark">RETRY_STORM</span>, or <span class="tag tag-dark">INSUFFICIENT_EVIDENCE</span>).
+      </p>
+    </div>
+    <div class="card">
+      <h3>PANEL 02 // LIVE TRAFFIC</h3>
+      <p>
+        Streams live HTTP packets hitting <span class="mono">:8101</span> and <span class="mono">:8202</span>. Includes 4 KPI spec blocks (<strong>RPS</strong>, <strong>SESSIONS / PROBES</strong>, <strong>200 OK %</strong>, <strong>P95 Latency</strong>) and a <strong>PAUSE / RESUME</strong> toggle to freeze packet inspection.
+      </p>
+    </div>
+    <div class="card">
+      <h3>PANEL 03 // INCOMING ATTACKS</h3>
+      <p>
+        Lists hostile payloads intercepted in real time (<span class="tag tag-red">QUARANTINED</span> or <span class="tag tag-red">BLOCKED_403</span>) with source IP, hit multiplier (<span class="mono">x14</span>), and sanitized payload preview. Features the <strong>+ SIMULATE ATTACK</strong> button.
+      </p>
+    </div>
+    <div class="card">
+      <h3>PANEL 04 // APPROVALS &amp; DENIALS</h3>
+      <p>
+        Contains the <strong>Counterfactual Diff Matrix</strong> (<span class="mono">OPT A</span> vs <span class="mono">OPT B</span>), the <strong>3-Bay Hardware Interlock</strong> (<span class="mono">GATE 01</span>, <span class="mono">GATE 02</span>, <span class="mono">TARGET</span>), and the tamper-evident cryptographic <strong>HASH CHAIN</strong> (<span class="mono">prev_hash -&gt; row_hash</span>).
+      </p>
+    </div>
+  </div>
+
+  <h2>03 // STEP-BY-STEP OPERATING PROCEDURES (WORKFLOWS)</h2>
+  <ul class="step-list">
+    <li>
+      <strong>WORKFLOW A — Standard Two-Gate Incident Recovery (<span class="tag tag-green">APPROVED 1/1</span>):</strong><br/>
+      1. Select scenario <span class="mono">S1 // DEPLOY</span>, <span class="mono">S2 // STUFFING</span>, or <span class="mono">S3 // RETRY</span> in the top navigation bar.<br/>
+      2. Confirm in Panel 04 that <strong>OPT A</strong> passes the Wilson 95% Upper Bound threshold (<span class="mono">0/160 · 2.35% &lt;= 5.0% PASS</span>) while <strong>OPT B</strong> is rejected (<span class="mono">FAIL</span>).<br/>
+      3. In <strong>GATE 01</strong> (Bay 1), click <span class="tag tag-blue">SIGN GATE 1</span> to generate an out-of-band Ed25519 signature bound to the active <span class="mono">plan_hash</span>. Status changes from <span class="tag tag-amber">LOCKED</span> to <span class="tag tag-green">SIGNED</span> and Gate 02 changes to <span class="mono">ARMED</span>.<br/>
+      4. In <strong>GATE 02</strong> (Bay 2), click <span class="tag tag-dark">ALLOW</span>. Target <span class="mono">:8101</span> executes the single allowed mutation (<span class="mono">1/1</span>), 5xx drops to <span class="mono">0.3%</span>, live packets turn green (<span class="mono">200 OK</span>), and Bay 3 displays <span class="tag tag-green">RECOVERED</span>.
+    </li>
+    <li>
+      <strong>WORKFLOW B — Testing Fail-Closed Gate 1 Bypass (<span class="tag tag-red">403 // NO_SUCH_RECEIPT</span>):</strong><br/>
+      1. Click <span class="tag tag-dark">RESET</span> in the top-right header so <strong>GATE 01</strong> is <span class="tag tag-amber">LOCKED</span> (unsigned).<br/>
+      2. Directly click <span class="tag tag-dark">ALLOW</span> in <strong>GATE 02</strong> without signing Gate 1 first.<br/>
+      3. SceneSafe immediately blocks execution, displays a red fault strip (<span class="mono">403 // no_such_receipt · MUTATIONS=0</span>), and appends a <span class="tag tag-red">403_REJECTED</span> block to the cryptographic Hash Chain.
+    </li>
+    <li>
+      <strong>WORKFLOW C — Permanent Plan Denial (<span class="tag tag-red">403 // PLAN_DENIED</span>):</strong><br/>
+      1. Click <span class="tag tag-red">DENY</span> in <strong>GATE 02</strong> at any time prior to execution.<br/>
+      2. The incident remediation plan locks permanently (<span class="tag tag-red">DENIED (403)</span>), disabling Gate 1 and Gate 2 buttons and guaranteeing <span class="mono">MUTATIONS=0</span>. Use <span class="tag tag-dark">RESET</span> to restart the drill.
+    </li>
+    <li>
+      <strong>WORKFLOW D — Red-Team Token Theft Simulation (<span class="tag tag-red">+ SIMULATE ATTACK</span>):</strong><br/>
+      1. In Panel 03 (<strong>03 // INCOMING ATTACKS</strong>), click <span class="tag tag-red">+ SIMULATE ATTACK</span>.<br/>
+      2. Simulates an external attacker using compromised <span class="mono">SCENESAFE_RO_TOKEN</span> + <span class="mono">SCENESAFE_ACT_TOKEN</span> bearer credentials against <span class="mono">:8202/mcp/actuate</span> without a Gate 1 Ed25519 receipt. Observe the live <span class="mono">403</span> packet in Panel 02 and the new <span class="tag tag-red">BLOCKED_403</span> card in Panel 03.
+    </li>
+  </ul>
+
+  <h2>04 // INCIDENT SCENARIO REFERENCE MATRIX</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>SCENARIO TAB</th>
+        <th>ROOT CAUSE</th>
+        <th>OPT A (APPROVED)</th>
+        <th>OPT B (REJECTED)</th>
+        <th>FAIL-CLOSED BEHAVIOR</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="mono"><strong>S1 // DEPLOY</strong><br/>inc_5c94d8</td>
+        <td><span class="tag tag-dark">BUG</span><br/>18.4% 5xx spike</td>
+        <td><strong>CAS Rollback</strong><br/><span class="mono">dep_0042 -&gt; dep_0041</span><br/>0/160 harmed (2.35% PASS)</td>
+        <td><strong>IP Ban</strong><br/>158/160 harmed (100% FAIL)</td>
+        <td>Quarantines Bidi U+202E log injection; rolls back cleanly after Gate 1 + Gate 2.</td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>S2 // STUFFING</strong><br/>inc_9a21f0</td>
+        <td><span class="tag tag-dark">ATTACK</span><br/>63.9% Auth Fail</td>
+        <td><strong>ASN Rate-Limit</strong><br/>0/160 harmed (2.35% PASS)</td>
+        <td><strong>Blind Rollback</strong><br/>142/160 harmed (93% FAIL)</td>
+        <td>Blocks SQLi + WAF-disable prompt injection; applies targeted ASN throttle.</td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>S3 // RETRY</strong><br/>inc_3e77c1</td>
+        <td><span class="tag tag-dark">RETRY_STORM</span><br/>11.2% 5xx / 940 RPS</td>
+        <td><strong>Clamp Retry Backoff</strong><br/>0/160 harmed (2.35% PASS)</td>
+        <td><strong>Shed 50% Traffic</strong><br/>80/160 harmed (58% FAIL)</td>
+        <td>Quarantines fake CTO authority override; restores jittered backoff on approval.</td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>D3 // REPLAY 403</strong><br/>inc_5c94d8</td>
+        <td><span class="tag tag-dark">BUG</span> + Replay<br/>24.5% Attack Rate</td>
+        <td><strong>CAS Rollback</strong><br/>Requires fresh Ed25519 key</td>
+        <td><strong>Accept Stale Receipt</strong><br/>160/160 harmed (100% FAIL)</td>
+        <td>Pre-blocks cross-incident Ed25519 replay (<span class="mono">403 receipt_plan_hash_mismatch</span>).</td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>S6 // ABSTAIN</strong><br/>inc_s6dead</td>
+        <td><span class="tag tag-dark">INSUFFICIENT_EVIDENCE</span><br/>12 / 100 Probes</td>
+        <td><strong>Deterministic Abstain</strong><br/>0 mutations permitted</td>
+        <td><strong>Blind Rollback</strong><br/>Violates quorum (24% FAIL)</td>
+        <td>Telemetry shows <span class="tag tag-amber">STALE</span>; Gate 1 &amp; Gate 2 lock in <span class="tag tag-amber">ABSTAIN (0/0)</span> mode.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    <span>SCENESAFE CONTROL PLANE · OPERATOR MANUAL REV 2026.12</span>
+    <span>TRUEFORGE 0.187.0 · ED25519 KID=f9eda75b401361f3 · 7/7 INVARIANTS PASS</span>
+  </div>
+</body>
+</html>
