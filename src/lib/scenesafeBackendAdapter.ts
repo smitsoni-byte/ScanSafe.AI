@@ -10,7 +10,9 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
+import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type {
   AuditChainRow,
   ScenarioId,
@@ -62,7 +64,31 @@ function getSqliteDatabaseSync() {
 function openReadOnlySqlite(dbPath: string): ReadOnlySqliteDatabase | null {
   const DatabaseSyncCtor = getSqliteDatabaseSync();
   if (!DatabaseSyncCtor) return null;
-  return new DatabaseSyncCtor(dbPath, { readOnly: true });
+  try {
+    const db = new DatabaseSyncCtor(dbPath, { readOnly: true });
+    // Probe one read so WAL-on-read-only-FS errors fail immediately and fall back to /tmp mirror.
+    db.prepare('SELECT 1 FROM sqlite_master LIMIT 1').get();
+    return db;
+  } catch {
+    try {
+      const cacheDir = path.join(os.tmpdir(), 'scenesafe_ro_cache');
+      fs.mkdirSync(cacheDir, { recursive: true });
+      const mirroredDb = path.join(cacheDir, 'scenesafe.db');
+      fs.copyFileSync(dbPath, mirroredDb);
+      for (const suffix of ['-wal', '-shm']) {
+        const srcSidecar = `${dbPath}${suffix}`;
+        const dstSidecar = `${mirroredDb}${suffix}`;
+        if (fs.existsSync(srcSidecar)) {
+          fs.copyFileSync(srcSidecar, dstSidecar);
+        } else if (fs.existsSync(dstSidecar)) {
+          fs.rmSync(dstSidecar, { force: true });
+        }
+      }
+      return new DatabaseSyncCtor(mirroredDb, { readOnly: true });
+    } catch {
+      return null;
+    }
+  }
 }
 
 const INCIDENT_ID_RE = /^inc_[a-z0-9]{3,32}$/;
@@ -153,12 +179,18 @@ export interface VaultVerificationResult {
 
 const derivedCache = new Map<string, CachedDerivedSummary>();
 
+const __adapterDir = path.dirname(fileURLToPath(import.meta.url));
+
 export function resolveBackendDir(customDir?: string): string {
   const candidate = (customDir || process.env.SCENESAFE_BACKEND_DIR || '').trim();
   if (candidate) {
     return path.resolve(candidate);
   }
-  return path.resolve(process.cwd(), 'backend', 'scenesafe-incident-agent');
+  const cwdPath = path.resolve(process.cwd(), 'backend', 'scenesafe-incident-agent');
+  if (fs.existsSync(cwdPath)) {
+    return cwdPath;
+  }
+  return path.resolve(__adapterDir, '..', '..', 'backend', 'scenesafe-incident-agent');
 }
 
 export function safeResolveUnder(baseDir: string, ...segments: string[]): string {

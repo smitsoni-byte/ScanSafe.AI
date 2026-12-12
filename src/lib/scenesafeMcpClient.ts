@@ -133,11 +133,20 @@ export function verifyRepoProofDocument(backendDir?: string): RepoProofSummary {
     const sigBytes = Buffer.from(fs.readFileSync(sigPath, 'utf8').trim(), 'hex');
     const pubBytes = Buffer.from(fs.readFileSync(pubPath, 'utf8').trim(), 'hex');
     const proofDomain = Buffer.from('scenesafe-proof-v1\0', 'utf8');
-    const signatureVerified = verifyEd25519Raw(
+    let signatureVerified = verifyEd25519Raw(
       pubBytes,
       Buffer.concat([proofDomain, proofBytes]),
       sigBytes
     );
+    // Tolerate CRLF checkouts on Windows without modifying cryptographic validation semantics.
+    if (!signatureVerified && proofBytes.includes(0x0d)) {
+      const lfBytes = Buffer.from(proofBytes.toString('utf8').replace(/\r\n/g, '\n'), 'utf8');
+      signatureVerified = verifyEd25519Raw(
+        pubBytes,
+        Buffer.concat([proofDomain, lfBytes]),
+        sigBytes
+      );
+    }
     const pubKeyFingerprint = crypto
       .createHash('sha256')
       .update(pubBytes)
@@ -249,6 +258,10 @@ export class ScenesafeRoMcpManager {
     if (this.externalUrl) {
       return this.ping();
     }
+    // Never spawn local Python subprocesses inside Vercel / AWS Lambda serverless functions.
+    if (process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME) {
+      return false;
+    }
     if (this.child && this.child.exitCode === null) {
       return true;
     }
@@ -279,7 +292,10 @@ export class ScenesafeRoMcpManager {
         PYTHONUNBUFFERED: '1',
       };
 
-      const proc = spawn('python3', ['-m', 'scenesafe.ro_server'], {
+      const pythonCmd =
+        process.env.SCENESAFE_PYTHON ||
+        (process.platform === 'win32' ? 'python' : 'python3');
+      const proc = spawn(pythonCmd, ['-m', 'scenesafe.ro_server'], {
         cwd: this.backendDir,
         env: childEnv,
         shell: false,
